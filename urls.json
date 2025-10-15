@@ -4,5 +4,8 @@
     },
     "linktree" : {
         "aman" : "https://linktr.ee/sid_am_ahd935"
+    },
+    "projects" : {
+        "TeamEdit" : "realtime-cte-production.up.railway.app"
     }
 }
